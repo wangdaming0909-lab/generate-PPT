@@ -1,0 +1,15 @@
+/.next
+/node_modules
+/coverage
+/artifacts
+/examples/output
+/.codex-build
+/.turbo
+/.vercel
+.env
+.env.local
+*.log
+*.tsbuildinfo
+*.zip
+/tmp_*
+/ppt_inspect_*

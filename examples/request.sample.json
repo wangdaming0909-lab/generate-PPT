@@ -1,0 +1,30 @@
+{
+  "selection": {
+    "subject": "数学",
+    "gradeStage": "小学五年级",
+    "textbookVersion": "人教版",
+    "chapter": "分数的意义",
+    "lessonHours": "第1课时",
+    "lessonType": "新授课",
+    "language": "zh-CN",
+    "pageRange": {
+      "min": 8,
+      "max": 12
+    },
+    "pageTypeDistribution": {
+      "lecture": 4,
+      "example": 2,
+      "practice": 2,
+      "summary": 1
+    }
+  },
+  "lessonPlanText": "课题：分数的意义\n教学目标：\n1. 理解单位“1”的含义，能结合具体情境认识分数。\n2. 会用分数表示平均分后的结果，理解分数各部分名称。\n重点难点：\n重点：理解分数的意义。\n难点：把“整体”看作单位1，并用分数准确表达。\n教学流程：\n一、导入：展示分蛋糕情境，引导学生思考“每人分得多少”。\n二、讲授：通过圆形、长方形纸片平均分，认识二分之一、四分之一。\n三、练习：判断哪些图形表示了四分之一，并说明理由。\n四、总结：回顾单位1、平均分、分数各部分名称。\n板书设计：分数的意义；单位1；平均分；分子；分母。\n示例/习题：\n例1：把一张纸平均分成4份，取其中1份，写作1/4。\n练习：把6个苹果平均分给2个小朋友，每人得到几个？用分数如何表示？",
+  "generateActions": true,
+  "generateImages": false,
+  "generationConfig": {
+    "outlinesModel": "qwen-plus-2025-07-28",
+    "contentModel": "qwen-plus-2025-07-28",
+    "actionsModel": "mock",
+    "imageProvider": "pexels"
+  }
+}
